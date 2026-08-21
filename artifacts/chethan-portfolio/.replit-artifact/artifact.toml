@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Chethan Gowda C | Developer Portfolio"
+description = "A polished personal portfolio for Chethan Gowda C, showcasing web development projects, technical skills, education, achievements, and contact information for recruiters and collaborators."
+version = "1.0.0"
+id = "artifacts/chethan-portfolio"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22988
+
+[services.development]
+run = "pnpm --filter @workspace/chethan-portfolio run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/chethan-portfolio", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/chethan-portfolio/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22988"
+BASE_PATH = "/"

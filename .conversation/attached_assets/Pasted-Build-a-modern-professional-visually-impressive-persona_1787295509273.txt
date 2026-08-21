@@ -1,0 +1,353 @@
+Build a modern, professional, visually impressive personal portfolio website for me.
+
+## About Me
+
+My name is **Chethan Gowda C**.
+
+I am a student/developer interested in web development, software development, UI/UX, and building real-world projects.
+
+Create the website so it presents me as a professional young developer and makes a strong impression on recruiters, companies, and visitors.
+
+## Main Goal
+
+Create a complete personal portfolio website that is:
+
+* Modern
+* Professional
+* Clean
+* Responsive
+* Fast
+* Interactive
+* Mobile-friendly
+* Easy to customize
+* Suitable for showcasing my projects, skills, education, and achievements
+
+## Design
+
+Use a premium modern developer portfolio design.
+
+Use:
+
+* Dark theme by default
+* Elegant gradients
+* Glassmorphism effects where appropriate
+* Smooth animations
+* Subtle hover effects
+* Modern typography
+* Rounded cards
+* Professional spacing
+* Attractive but not excessive animations
+* Excellent contrast and readability
+
+Do NOT make it look like a generic template.
+
+## Website Sections
+
+### 1. Navigation Bar
+
+Create a sticky navigation bar with:
+
+* Logo/name: "Chethan Gowda C"
+* Home
+* About
+* Skills
+* Projects
+* Education
+* Achievements
+* Contact
+
+Add smooth scrolling when navigation links are clicked.
+
+On mobile, create a responsive hamburger menu.
+
+### 2. Hero Section
+
+Create an impressive hero section.
+
+Display:
+
+"Hi, I'm Chethan Gowda C"
+
+Headline:
+"Developer • Creator • Problem Solver"
+
+Add a short introduction explaining that I enjoy building modern websites, applications, and technology projects.
+
+Add two buttons:
+
+* "View My Projects"
+* "Contact Me"
+
+Add attractive developer-themed visual elements or an animated background.
+
+Include social media icons for:
+
+* GitHub
+* LinkedIn
+* Instagram
+
+Use placeholder links that I can easily replace later.
+
+### 3. About Me
+
+Create an About section with a professional introduction.
+
+Mention that I am passionate about technology, programming, web development, learning new technologies, and creating useful projects.
+
+Add a profile image area with a professional placeholder image that I can replace later.
+
+Include a few small information cards such as:
+
+* Developer
+* Student
+* Project Builder
+* Technology Enthusiast
+
+### 4. Skills
+
+Create a visually attractive skills section.
+
+Include categories:
+
+Frontend:
+
+* HTML
+* CSS
+* JavaScript
+* React
+
+Backend:
+
+* Node.js
+* Express.js
+
+Programming:
+
+* JavaScript
+* Python
+* Java
+
+Tools:
+
+* Git
+* GitHub
+* VS Code
+* Replit
+
+Show skills using modern cards or animated progress/skill indicators.
+
+Do not exaggerate skill levels.
+
+### 5. Projects
+
+Create a professional project showcase section.
+
+Create reusable project cards.
+
+Each card should contain:
+
+* Project image
+* Project title
+* Short description
+* Technologies used
+* GitHub button
+* Live Demo button
+
+Initially add these example projects:
+
+1. TrustPay
+   Description: A modern payment-related web application with a clean and responsive user interface.
+
+2. Shopping Website
+   Description: An e-commerce website created using modern web technologies.
+
+3. Personal Portfolio
+   Description: My personal developer portfolio showcasing my skills, projects, and achievements.
+
+Make the project section easy for me to add more projects later.
+
+### 6. Education
+
+Create a timeline-style education section.
+
+Include placeholders for:
+
+* Degree/Course
+* College/Institution
+* Year
+* Description
+
+Make it easy for me to replace the placeholder information with my actual education details.
+
+### 7. Achievements
+
+Create an achievements section.
+
+Add cards for:
+
+* Certifications
+* Hackathons
+* Projects
+* Competitions
+* Awards
+
+Use placeholder content that I can edit later.
+
+### 8. Resume
+
+Add a dedicated Resume section.
+
+Create a button:
+"Download Resume"
+
+Use a placeholder PDF path such as `/resume.pdf`.
+
+Make it easy for me to upload my resume later.
+
+### 9. Contact Section
+
+Create a professional contact section.
+
+Include:
+
+* Email
+* Phone placeholder
+* Location
+* GitHub
+* LinkedIn
+
+Create a contact form with:
+
+* Name
+* Email
+* Message
+* Send Message button
+
+Add proper validation.
+
+If a backend/email service is not configured, make the form visually functional and clearly structure it so I can connect an email service later.
+
+### 10. Footer
+
+Create a clean footer containing:
+
+"© 2026 Chethan Gowda C. All rights reserved."
+
+Include social media links and a "Back to Top" button.
+
+## Technical Requirements
+
+Use:
+
+* HTML
+* CSS
+* JavaScript
+
+If React is more suitable for the project, use React with a clean component structure.
+
+Make the code clean, modular, and easy to understand.
+
+Create reusable components for:
+
+* Navbar
+* Hero
+* About
+* Skills
+* Projects
+* Education
+* Achievements
+* Contact
+* Footer
+
+## Animations
+
+Add tasteful animations such as:
+
+* Fade-in sections
+* Slide-up cards
+* Hover effects
+* Button animations
+* Smooth scrolling
+* Animated background elements
+* Scroll reveal animations
+
+Animations should be smooth and professional and should not make the website slow.
+
+Respect `prefers-reduced-motion` for users who disable animations.
+
+## Responsive Design
+
+The website must work perfectly on:
+
+* Desktop
+* Laptop
+* Tablet
+* Mobile
+
+Test the layout at different screen sizes and fix:
+
+* Overflow
+* Broken navigation
+* Text wrapping
+* Image sizing
+* Button positioning
+* Mobile spacing
+
+## SEO
+
+Add:
+
+* Proper page title
+* Meta description
+* Open Graph metadata
+* Semantic HTML
+* Accessible headings
+* Alt text for images
+* Good accessibility practices
+
+Use:
+"Chethan Gowda C | Developer Portfolio"
+
+as the page title.
+
+## Performance
+
+Optimize the website for:
+
+* Fast loading
+* Minimal unnecessary dependencies
+* Optimized images
+* Good Lighthouse performance
+* Responsive interactions
+
+## Important Customization
+
+Put all personal information, social links, project information, and contact information in an easy-to-edit configuration/data section where possible.
+
+Use obvious placeholders such as:
+
+YOUR_EMAIL
+YOUR_GITHUB_URL
+YOUR_LINKEDIN_URL
+YOUR_INSTAGRAM_URL
+YOUR_PHONE
+YOUR_LOCATION
+
+Do NOT invent my personal email, phone number, college, address, GitHub username, LinkedIn profile, or achievements.
+
+## Final Requirements
+
+Before finishing:
+
+1. Make sure the project runs correctly in Replit.
+2. Fix all errors.
+3. Make sure every navigation link works.
+4. Make sure the website is responsive.
+5. Make sure buttons have proper hover states.
+6. Make sure there are no broken images.
+7. Make sure there are no console errors.
+8. Make the design look polished and professional.
+9. Keep the code organized.
+10. Give me clear instructions on exactly where I should replace my personal information, profile photo, resume, social links, and project details.
+
+Do not just create a basic template. Build a polished portfolio that looks like a real professional developer portfolio.
