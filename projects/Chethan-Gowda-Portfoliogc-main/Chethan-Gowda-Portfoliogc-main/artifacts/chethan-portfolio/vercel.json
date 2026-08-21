@@ -1,0 +1,9 @@
+{
+  "buildCommand": "pnpm --filter @workspace/chethan-portfolio run build:vercel",
+  "outputDirectory": "artifacts/chethan-portfolio/dist",
+  "installCommand": "pnpm install --ignore-scripts",
+  "framework": null,
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
